@@ -1,4 +1,4 @@
-const BASE_URL = "https://api-iranifarsh.gawyhub.online";
+const BASE_URL = "https://api-iranifarsh.neofy.ir";
 
 /**
  * دریافت کامنت‌های تایید‌شده از طریق API محصول

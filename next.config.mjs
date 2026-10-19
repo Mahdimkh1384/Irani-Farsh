@@ -5,12 +5,12 @@ const nextConfig = {
         remotePatterns: [
             {
                 protocol: 'https',
-                hostname: 'api-iranifarsh.gawyhub.online',
+                hostname: 'api-iranifarsh.neofy.ir',
                 pathname: '/uploads/**',
             },
             {
                 protocol: 'https',
-                hostname: 'api.iranifarsh.neofy.ir',
+                hostname: 'api-iranifarsh.gawyhub.online',
                 pathname: '/uploads/**',
             },
         ],

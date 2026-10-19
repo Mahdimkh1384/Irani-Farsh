@@ -50,7 +50,7 @@ export default function Register() {
         };
 
         try {
-            const res = await fetch("https://api-iranifarsh.gawyhub.online/users/register", {
+            const res = await fetch("https://api-iranifarsh.neofy.ir/users/register", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 credentials: "include",
