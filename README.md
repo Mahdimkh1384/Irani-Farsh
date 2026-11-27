@@ -20,7 +20,7 @@
 - ✅ Possibility of exit
 - ✅ Ability to sort products
 - ✅ Has Pagination
-- ❌ No product filterin
+- ❌ No product filtering
 
 # preview 👁️‍🗨️
 
